@@ -1,4 +1,4 @@
-#DeepControls Version 1.0.0.0
+# DeepControls Version 1.0.0.0
 
 # Mobile Forensic Scanning Payload - Technical Documentation
 
