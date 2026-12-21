@@ -1,0 +1,32 @@
+{
+  "spyware_signatures": {
+    "Pegasus": [
+      "/data/local/tmp/Pegasus",
+      "com.apple.mobile.core.pegasus",
+      "xid_pegasus",
+      "pegasus_agent"
+    ],
+    "Predator": [
+      "predator_service",
+      "/system/bin/predator"
+    ],
+    "Generic_Spyware": [
+      "spyware_agent",
+      "hidden_monitor",
+      "remote_access_tool",
+      "keylogger_service"
+    ]
+  },
+  "suspicious_paths": [
+    "/data/local/tmp",
+    "/system/bin",
+    "/system/xbin",
+    "/data/app",
+    "/vendor/bin"
+  ],
+  "hidden_patterns": [
+    ".*",
+    "hidden_",
+    "tmp_"
+  ]
+}
