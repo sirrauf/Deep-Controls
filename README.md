@@ -39,7 +39,7 @@ The scanner employs three primary detection vectors:
 
 ### Setup
 1. Clone or move the payload to the target device.
-2. Ensure `signatures.json` is in the same directory as `forensic_scanner.py`.
+2. Ensure `signatures.json` is in the same directory as `deepcontrols.py.py`.
 
 ## Usage Guide
 To run the scanner on the current directory:
